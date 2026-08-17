@@ -370,15 +370,10 @@ FodyWeavers.xsd
 # 数据集
 datasets/
 
-# 训练输出
-runs/
-
 # 模型权重
 *.pt
 
 # 视频文件
-*.mp4
-*.avi
 *.mov
 
 # Python 缓存
