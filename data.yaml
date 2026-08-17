@@ -1,0 +1,6 @@
+path: ./datasets/XJTLU_2023_Detection_ALL
+train: images/train
+val: images/val
+
+nc: 1
+names: ['armor']
